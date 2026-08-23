@@ -3,14 +3,14 @@
   "platform": "darwin",
   "arch": "x64",
   "fileName": "Ajanstik-Operasyon-Merkezi-4.51.5-x64.zip",
-  "size": 120388610,
-  "sha256": "c3fbc5e12075c741c4c97bd8288b892dd56f2f1e672dc60255c17979b7989297",
-  "publishedAt": "2026-08-23T02:40:57.700Z",
+  "size": 120388576,
+  "sha256": "c4f854d4398bde30af885fc055bd0a868bc21622053eae4b06c5417e4563e677",
+  "publishedAt": "2026-08-23T03:12:44.707Z",
   "parts": [
     {
       "part": "0000",
       "size": 16777216,
-      "sha256": "99b7f9d03d75ed789a22767f558af1ee7a4f2dac947ae51694a298431fc7556f"
+      "sha256": "4c26319349bbc94a2c61db72ac4b1354868ce5a4259221c71f90fff331738bad"
     },
     {
       "part": "0001",
@@ -35,17 +35,17 @@
     {
       "part": "0005",
       "size": 16777216,
-      "sha256": "2d98b806bc16db65d362c39990a080659303d11f893cc838d1102ac531f4236d"
+      "sha256": "d436c7a9c773cc7fbf1f0b437177b7ae3f7abeebbf70b35e9f535a05fcb0c9b0"
     },
     {
       "part": "0006",
       "size": 16777216,
-      "sha256": "1a92eccfa1aab0f972c981e4cef3b15aefb078b4e52eed1c681586b3b39495e6"
+      "sha256": "f8054dcd6c7701e09f5108758fa0437fcb3ac81fa3bb02867bc0e29fbd5abb51"
     },
     {
       "part": "0007",
-      "size": 2948098,
-      "sha256": "fd11385579cc34745653c5cb13f1cd3e8249e7d4e37df7a6a9da06329a165fe9"
+      "size": 2948064,
+      "sha256": "ddbcd1ac6a98678c47274c10e790bb6a67c84c374c37fa83fe34431a99bc6e2c"
     }
   ]
 }
