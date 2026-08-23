@@ -1,51 +1,51 @@
 {
-  "version": "4.51.4",
+  "version": "4.51.5",
   "platform": "darwin",
   "arch": "arm64",
-  "fileName": "Ajanstik-Operasyon-Merkezi-4.51.4-arm64.zip",
-  "size": 118271725,
-  "sha256": "6e16640a4d614ebee5c60d0ef47330cd82f0c1530d6223ce350d16880abc3343",
-  "publishedAt": "2026-08-23T02:03:46.035Z",
+  "fileName": "Ajanstik-Operasyon-Merkezi-4.51.5-arm64.zip",
+  "size": 118272367,
+  "sha256": "ae4179d7b79e73439209ece56b3225b7c6f1da91f06762bf14cbc0c8f49e8bac",
+  "publishedAt": "2026-08-23T02:32:35.986Z",
   "parts": [
     {
       "part": "0000",
       "size": 16777216,
-      "sha256": "0c42ce73f7001fb3bcc504de80339ff70eab60d7b8cac3bbeae0d49aa0d21acd"
+      "sha256": "913a1e25d90eda87aa329138f91577d0f92a23dd8222dbc72d18a62b6c05fa64"
     },
     {
       "part": "0001",
       "size": 16777216,
-      "sha256": "639029a8fa89c5c4aa0208fa5729910c677d202e00664ec25a5114204f892bb3"
+      "sha256": "a4e8b217ad3f9724496b4d24595377a04b5fda0c2fcd74ac3c8cab73ec2a2c61"
     },
     {
       "part": "0002",
       "size": 16777216,
-      "sha256": "657e324d3627d4daeceb157bb5fc198ad7640f69828992ec76c95ad05e3fd412"
+      "sha256": "33b381cd1cd25a429278b86a4040220fc47a9cb58eb72ac7a387ef6a0b2e2b1d"
     },
     {
       "part": "0003",
       "size": 16777216,
-      "sha256": "1b1ca3c28141d3df0389ced1ce6c904372548bd820a643652bd1bf97437ea16c"
+      "sha256": "f14f443183290de9b82f559a962d89b28b416355d886ac6a355efa70fe194225"
     },
     {
       "part": "0004",
       "size": 16777216,
-      "sha256": "770e331806a5eadc328f759f9cdfbd35113d7a5427c6b20503e2c5d69311453d"
+      "sha256": "bc8f0c36cc2cfa3a2cb2d35c06d1e8b336e1e45f57da1b3dbdf8115288b36759"
     },
     {
       "part": "0005",
       "size": 16777216,
-      "sha256": "172e784cd7414e7e39b6d047d334d796314b5f49cd0f457237c160b3be2e13e7"
+      "sha256": "5dca8bbacdab470252080802d3c709f7e7092a7e4797757eda42f208728adf7f"
     },
     {
       "part": "0006",
       "size": 16777216,
-      "sha256": "c81101ba849bd248539acc219735a29f8a2965321ad585c906094bb8c679c8e6"
+      "sha256": "240cd2d52766ac66501b6aecf262bb235980bba6d80db7e3ad69144c235519e1"
     },
     {
       "part": "0007",
-      "size": 831213,
-      "sha256": "09e9cf1c56fb74c13dcc889c360f21f52da57cab496dbe2558e09cc49a974d52"
+      "size": 831855,
+      "sha256": "e68bd98b0422e2487862fb4eef017a3406d76fe5d6ce886c5aeb4cc853ae065b"
     }
   ]
 }
