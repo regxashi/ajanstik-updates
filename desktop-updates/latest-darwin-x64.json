@@ -4,13 +4,13 @@
   "arch": "x64",
   "fileName": "Ajanstik-Operasyon-Merkezi-4.51.6-x64.zip",
   "size": 120390056,
-  "sha256": "5a7e5fae2cc9d42134631533d37e48c3bb716ac9962b335c1fd1fbf381fc98b2",
-  "publishedAt": "2026-08-26T06:55:38.736Z",
+  "sha256": "40af26ceef61fa573cdbfa4b9b3455d30a96312e71b294c8f2e3dc13547ee168",
+  "publishedAt": "2026-08-26T06:57:42.034Z",
   "parts": [
     {
       "part": "0000",
       "size": 16777216,
-      "sha256": "a56db9c97665c8f9d94139eeb438e0dddfcf86dffd377dc201b00dc83dfa9115"
+      "sha256": "fb793e661040bb7239097caf18bfb625a5fad24724503e6b69b3fbece194fd1d"
     },
     {
       "part": "0001",
@@ -35,17 +35,17 @@
     {
       "part": "0005",
       "size": 16777216,
-      "sha256": "9d52a3ab89a0c280b02c49c9de7eaaf60341d66853ee9411b3595cb071dbbaf7"
+      "sha256": "1792b0ea4f63ed70503435724fb38073bd09d4243db94e88007e4428c0753bd1"
     },
     {
       "part": "0006",
       "size": 16777216,
-      "sha256": "4a475668345ae3fa3f60ae04caef5f9981c22d4217f838876faf6ee3ebdf166b"
+      "sha256": "22eaa58627d30bec1ab57e684ba28ed2325fbd3a12df3b7519c513c83029b06e"
     },
     {
       "part": "0007",
       "size": 2949544,
-      "sha256": "5be00ae7e17a582e44610c4a04925a2d961d1a81fca9f726d3b509a18dc497d1"
+      "sha256": "c1dd64bea1b9f3d5b02b6289b7fb73ec38524880e95d026c5fd8661153c17479"
     }
   ]
 }
